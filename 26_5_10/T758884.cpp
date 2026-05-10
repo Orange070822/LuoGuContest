@@ -2,22 +2,15 @@
 using namespace std;
 
 int main(){
-    long long a = 0 , b = 0;
+    ios :: sync_with_stdio(false);
+    cin.tie(nullptr);
+
     int T;
     cin >> T;
-    for(int i = 0 ; i < T ; ++i){
-        cin >> a;
-        if(a & 1){
-            cout << "1" <<endl;
-            continue;
-        } else {
-            for(long long j = 1 ; j <= a ; ++j)
-            {
-                if(gcd(a,j) == (a & j)){
-                    cout << j << endl;
-                    break;
-                }
-            }
-        }
+    while(T--){
+        unsigned long long x;
+        cin >> x;
+        cout << (x & (-x)) << endl;
     }
+    return 0;
 }
